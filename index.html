@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Limon Dental Service</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ===== MAIN PAGE ===== -->
+<div id="mainPage" class="page active">
+
+  <!-- Header -->
+  <header class="main-header">
+    <button class="settings-btn" onclick="openSettings()">
+      <i class="fas fa-bars"></i> Ayarlar
+    </button>
+    <div class="header-logo">
+      <div class="logo-icon">
+        <span class="logo-lemon">🍋</span>
+      </div>
+      <div class="logo-text">
+        <span class="logo-main">LIMON DENTAL</span>
+        <span class="logo-sub">SERVICE</span>
+      </div>
+    </div>
+    <div class="header-website">
+      <i class="fas fa-globe"></i>
+      <a href="https://limondental.az" target="_blank">limondental.az</a>
+    </div>
+  </header>
+
+  <!-- Sidebar + Main Content Layout -->
+  <div class="main-layout">
+
+    <!-- Sidebar Partners -->
+    <aside class="sidebar-partners">
+      <p class="sidebar-title">PARTNYORLAR</p>
+      <div class="partner-list">
+        <div class="partner-item"><img src="images/partners/cedu.svg" alt="CEDU 3D" /></div>
+        <div class="partner-item"><img src="images/partners/creality.svg" alt="Creality 3D" /></div>
+        <div class="partner-item"><img src="images/partners/philden.svg" alt="Philden" /></div>
+        <div class="partner-item"><img src="images/partners/eighteeth.svg" alt="Eighteeth" /></div>
+        <div class="partner-item"><img src="images/partners/zetin.svg" alt="Zetin" /></div>
+        <div class="partner-item"><img src="images/partners/zubler.svg" alt="Zubler" /></div>
+        <div class="partner-item"><img src="images/partners/tdss.svg" alt="TDSS" /></div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <p class="hero-label">LİMON DENTAL</p>
+        <h1 class="hero-title">Stomatoloji avadanlıqların ehtiyat hissələri və peşəkar təmiri</h1>
+        <p class="hero-subtitle">Spare Parts for Dental Equipment and Professional Repair Services</p>
+
+        <!-- Contact Cards -->
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-label"><i class="fas fa-phone"></i> TELEFON</div>
+            <a href="tel:+994102502015" class="contact-card-value">010 250 20 15</a>
+            <a href="tel:+994703800678" class="contact-card-value">070 380 06 78</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-label"><i class="fab fa-whatsapp"></i> WHATSAPP</div>
+            <a href="https://wa.me/994102502015" target="_blank" class="contact-card-value">010 250 20 15</a>
+            <a href="https://wa.me/994703800678" target="_blank" class="contact-card-value">070 380 06 78</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-label"><i class="fas fa-location-dot"></i> ÜNVAN</div>
+            <span class="contact-card-value">Bakı, Səməd Vurğun 230</span>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-label"><i class="fas fa-envelope"></i> EMAİL</div>
+            <a href="mailto:zaur.mikayilov@limondental.az" class="contact-card-value">zaur.mikayilov@limondental.az</a>
+            <a href="https://www.instagram.com/limondentalservis.az" target="_blank" class="contact-card-value">@limondentalservis.az</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers Section -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Tez-Tez Satılan Məhsullar</h2>
+          <span class="section-badge">BEST SELLERS</span>
+        </div>
+        <div class="media-grid media-grid-3" id="productsGrid">
+          <!-- Products will be added by user via admin -->
+          <div class="media-placeholder" onclick="triggerUpload('products', this)">
+            <i class="fas fa-plus"></i>
+            <span>Şəkil əlavə et</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certificates Section -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Sertifikatlar</h2>
+          <span class="section-badge">CERTIFICATES</span>
+        </div>
+        <div class="media-grid media-grid-3" id="certsGrid">
+          <div class="media-placeholder" onclick="triggerUpload('certs', this)">
+            <i class="fas fa-plus"></i>
+            <span>Şəkil əlavə et</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Trainings Section -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Peşəkar Təlimlər</h2>
+          <span class="section-badge">PROFESSIONAL TRAININGS</span>
+        </div>
+
+        <!-- Zubler -->
+        <div class="training-group">
+          <div class="training-group-header">
+            <h3 class="training-brand">Zubler</h3>
+            <span class="training-country">GERMANY</span>
+          </div>
+          <p class="training-desc">Almaniya istehsalı olan Zubler brendinin avadanlıqlarının peşəkar təlimdən.</p>
+          <div class="media-grid media-grid-3" id="zublerGrid">
+            <div class="media-placeholder" onclick="triggerUpload('zubler', this)">
+              <i class="fas fa-plus"></i>
+              <span>Şəkil/Video əlavə et</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TDSS -->
+        <div class="training-group">
+          <div class="training-group-header">
+            <h3 class="training-brand">TDSS</h3>
+            <span class="training-country">TURKEY</span>
+          </div>
+          <p class="training-desc">Türkiyə istehsalı olan TDSS brendinin avadanlıqlarının peşəkar təlimi.</p>
+          <div class="media-grid media-grid-2" id="tdssGrid">
+            <div class="media-placeholder" onclick="triggerUpload('tdss', this)">
+              <i class="fas fa-plus"></i>
+              <span>Şəkil/Video əlavə et</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Eighteeth -->
+        <div class="training-group">
+          <div class="training-group-header">
+            <h3 class="training-brand">Eighteeth</h3>
+            <span class="training-country">CHINA</span>
+          </div>
+          <p class="training-desc">Eighteeth brendinə məxsus avadanlıqların peşəkar təlimi.</p>
+          <div class="media-grid media-grid-3" id="eighteethGrid">
+            <div class="media-placeholder" onclick="triggerUpload('eighteeth', this)">
+              <i class="fas fa-plus"></i>
+              <span>Şəkil/Video əlavə et</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Philden Milling -->
+        <div class="training-group">
+          <div class="training-group-header">
+            <h3 class="training-brand">Philden Milling</h3>
+            <span class="training-country">CHINA</span>
+          </div>
+          <p class="training-desc">Philden brendinə məxsus milling avadanlıqların peşəkar təlimi.</p>
+          <div class="media-grid media-grid-2" id="phildenGrid">
+            <div class="media-placeholder" onclick="triggerUpload('philden', this)">
+              <i class="fas fa-plus"></i>
+              <span>Şəkil/Video əlavə et</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partners Section -->
+      <section class="section">
+        <div class="partners-grid" id="partnersGridMain">
+          <div class="partner-card"><img src="images/partners/cedu.svg" alt="CEDU 3D" /></div>
+          <div class="partner-card"><img src="images/partners/creality.svg" alt="Creality 3D" /></div>
+          <div class="partner-card"><img src="images/partners/philden.svg" alt="Philden" /></div>
+          <div class="partner-card"><img src="images/partners/eighteeth.svg" alt="Eighteeth" /></div>
+          <div class="partner-card partner-card-active"><img src="images/partners/zetin.svg" alt="Zetin" /></div>
+          <div class="partner-card"><img src="images/partners/zubler.svg" alt="Zubler" /></div>
+          <div class="partner-card"><img src="images/partners/tdss.svg" alt="TDSS" /></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-inner">
+      <div class="footer-col footer-col-logo">
+        <div class="footer-logo">
+          <div class="footer-logo-icon">🍋</div>
+          <div>
+            <div class="footer-logo-name">limon</div>
+            <div class="footer-logo-service">SERVICE</div>
+          </div>
+        </div>
+        <p class="footer-desc">Stomatoloji avadanlıqların ehtiyat hissələri və peşəkar təmir xidmətləri.</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">ƏLAQƏ</h4>
+        <ul class="footer-list">
+          <li><a href="tel:+994102502015"><i class="fas fa-phone"></i> 010 250 20 15</a></li>
+          <li><a href="tel:+994703800678"><i class="fas fa-phone"></i> 070 380 06 78</a></li>
+          <li><i class="fas fa-location-dot"></i> Bakı, Səməd Vurğun 230</li>
+          <li><a href="mailto:zaur.mikayilov@limondental.az"><i class="fas fa-envelope"></i> zaur.mikayilov@limondental.az</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">SAYT &amp; SOSİAL</h4>
+        <ul class="footer-list">
+          <li><a href="https://limondental.az" target="_blank"><i class="fas fa-globe"></i> limondental.az</a></li>
+          <li><a href="https://www.instagram.com/limondentalservis.az" target="_blank"><i class="fab fa-instagram"></i> @limondentalservis.az</a></li>
+          <li><a href="https://wa.me/994102502015" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp: 010 250 20 15 / 070 380 06 78</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Limon Dental. Bütün hüquqlar qorunur.</p>
+    </div>
+  </footer>
+
+</div>
+<!-- END MAIN PAGE -->
+
+
+<!-- ===== SETTINGS PAGE ===== -->
+<div id="settingsPage" class="page" style="display:none">
+  <header class="settings-header">
+    <button class="back-btn" onclick="closeSettings()">
+      <i class="fas fa-arrow-left"></i> Geri Qayıt
+    </button>
+    <div class="header-logo">
+      <div class="logo-icon">
+        <span class="logo-lemon">🍋</span>
+      </div>
+      <div class="logo-text">
+        <span class="logo-main">LIMON DENTAL</span>
+        <span class="logo-sub">SERVICE</span>
+      </div>
+    </div>
+    <div></div>
+  </header>
+
+  <div class="settings-layout">
+    <!-- Sidebar Nav -->
+    <nav class="settings-nav">
+      <button class="nav-item active" onclick="showTab('satis', this)">Satış <i class="fas fa-chevron-right"></i></button>
+      <button class="nav-item" onclick="showTab('servis', this)">Servis <i class="fas fa-chevron-right"></i></button>
+      <button class="nav-item" onclick="showTab('xidmetler', this)">Xidmətlər <i class="fas fa-chevron-right"></i></button>
+      <button class="nav-item" onclick="showTab('muraciet', this)">Yeni servis müraciəti <i class="fas fa-chevron-right"></i></button>
+      <button class="nav-item" onclick="showTab('catdirilma', this)">Çatdırılma və quraşdırılma <i class="fas fa-chevron-right"></i></button>
+      <button class="nav-item" onclick="showTab('elaqe', this)">Bizimlə Əlaqə <i class="fas fa-chevron-right"></i></button>
+    </nav>
+
+    <!-- Tab Contents -->
+    <div class="settings-content">
+
+      <!-- SATIŞ TAB -->
+      <div id="tab-satis" class="tab-panel active">
+        <h2 class="tab-title">Satış</h2>
+        <div class="contact-row">
+          <a href="tel:+994556307791" class="contact-row-item">
+            <i class="fas fa-phone"></i> +994 55 630 77 91
+          </a>
+        </div>
+        <div class="contact-row">
+          <a href="https://wa.me/994556307791" target="_blank" class="contact-row-item">
+            <i class="fab fa-whatsapp"></i> +994 55 630 77 91
+          </a>
+        </div>
+        <div class="media-grid media-grid-3 mt-20" id="satisGrid">
+          <div class="media-placeholder" onclick="triggerUpload('satis', this)">
+            <i class="fas fa-plus"></i>
+            <span>Şəkil/Video əlavə et</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVİS TAB -->
+      <div id="tab-servis" class="tab-panel">
+        <h2 class="tab-title">Servis</h2>
+        <div class="media-grid media-grid-2 mt-20" id="servisGrid">
+          <div class="media-placeholder" onclick="triggerUpload('servis', this)">
+            <i class="fas fa-plus"></i>
+            <span>Şəkil/Video əlavə et</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- XİDMƏTLƏR TAB -->
+      <div id="tab-xidmetler" class="tab-panel">
+        <h2 class="tab-title">Xidmətlər</h2>
+        <p class="tab-desc">Çatdırılma quraşdırılma xidməti və ehdiyat hissə ilə təmin olunması.</p>
+        <div class="media-grid media-grid-2 mt-20" id="xidmetlerGrid">
+          <div class="media-placeholder" onclick="triggerUpload('xidmetler', this)">
+            <i class="fas fa-plus"></i>
+            <span>Şəkil/Video əlavə et</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- YENİ SERVİS MÜRACİƏTİ TAB -->
+      <div id="tab-muraciet" class="tab-panel">
+        <h2 class="tab-title form-main-title">AVADANLIQ QƏBUL FORMU</h2>
+
+        <form id="serviceForm" onsubmit="sendServiceForm(event)">
+          <div class="form-section">
+            <h3 class="form-section-title">1. Müştəri məlumatı</h3>
+            <div class="form-group">
+              <label>Ad, Soyad</label>
+              <input type="text" name="fullname" required placeholder="" />
+            </div>
+            <div class="form-group">
+              <label>Telefon nömrəsi</label>
+              <div class="phone-row">
+                <select name="countryCode" class="country-select">
+                  <option value="+994">🇦🇿 +994</option>
+                  <option value="+90">🇹🇷 +90</option>
+                  <option value="+7">🇷🇺 +7</option>
+                  <option value="+1">🇺🇸 +1</option>
+                  <option value="+44">🇬🇧 +44</option>
+                  <option value="+49">🇩🇪 +49</option>
+                  <option value="+33">🇫🇷 +33</option>
+                  <option value="+39">🇮🇹 +39</option>
+                  <option value="+34">🇪🇸 +34</option>
+                  <option value="+31">🇳🇱 +31</option>
+                  <option value="+46">🇸🇪 +46</option>
+                  <option value="+47">🇳🇴 +47</option>
+                  <option value="+45">🇩🇰 +45</option>
+                  <option value="+358">🇫🇮 +358</option>
+                  <option value="+48">🇵🇱 +48</option>
+                  <option value="+380">🇺🇦 +380</option>
+                  <option value="+375">🇧🇾 +375</option>
+                  <option value="+995">🇬🇪 +995</option>
+                  <option value="+374">🇦🇲 +374</option>
+                  <option value="+992">🇹🇯 +992</option>
+                  <option value="+998">🇺🇿 +998</option>
+                  <option value="+7">🇰🇿 +7</option>
+                  <option value="+993">🇹🇲 +993</option>
+                  <option value="+996">🇰🇬 +996</option>
+                  <option value="+86">🇨🇳 +86</option>
+                  <option value="+91">🇮🇳 +91</option>
+                  <option value="+81">🇯🇵 +81</option>
+                  <option value="+82">🇰🇷 +82</option>
+                  <option value="+966">🇸🇦 +966</option>
+                  <option value="+971">🇦🇪 +971</option>
+                  <option value="+98">🇮🇷 +98</option>
+                  <option value="+964">🇮🇶 +964</option>
+                  <option value="+20">🇪🇬 +20</option>
+                  <option value="+27">🇿🇦 +27</option>
+                  <option value="+55">🇧🇷 +55</option>
+                  <option value="+54">🇦🇷 +54</option>
+                  <option value="+52">🇲🇽 +52</option>
+                  <option value="+61">🇦🇺 +61</option>
+                  <option value="+64">🇳🇿 +64</option>
+                </select>
+                <input type="tel" name="phone" required placeholder="" class="phone-input" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="" />
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3 class="form-section-title">2. Avadanlıq məlumatı</h3>
+            <div class="form-group">
+              <label>Avadanlığın adı</label>
+              <input type="text" name="deviceName" required placeholder="məs: CBCT, printer, motor və s." />
+            </div>
+            <div class="form-group">
+              <label>Marka / model</label>
+              <input type="text" name="brandModel" />
+            </div>
+            <div class="form-group">
+              <label>Seriya nömrəsi</label>
+              <input type="text" name="serialNumber" />
+            </div>
+            <div class="form-group">
+              <label>Alınma tarixi</label>
+              <input type="text" name="purchaseDate" placeholder="" />
+            </div>
+            <div class="form-group">
+              <label>Zəmanət var?</label>
+              <div class="toggle-row">
+                <button type="button" class="toggle-btn active" data-field="warranty" data-value="Bəli" onclick="selectToggle(this)">Bəli</button>
+                <button type="button" class="toggle-btn" data-field="warranty" data-value="Xeyir" onclick="selectToggle(this)">Xeyir</button>
+              </div>
+              <input type="hidden" name="warranty" value="Bəli" />
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3 class="form-section-title">3. Problem məlumatı</h3>
+            <div class="form-group">
+              <label>Problemin təsviri</label>
+              <div class="upload-area" onclick="triggerFormUpload()" id="formUploadArea">
+                <i class="fas fa-arrow-up-from-bracket"></i>
+                <span>Şəkil əlavə et (qalereyadan seç)</span>
+                <input type="file" id="formFileInput" accept="image/*,video/*" multiple style="display:none" onchange="handleFormFiles(this)" />
+              </div>
+              <div id="formFilePreview" class="file-preview-row"></div>
+              <textarea name="problemDesc" rows="4" placeholder=""></textarea>
+            </div>
+            <div class="form-group">
+              <label>Problem nə vaxtdan başlayıb?</label>
+              <input type="text" name="problemStart" />
+            </div>
+            <div class="form-group">
+              <label>Əvvəl servis olunub?</label>
+              <div class="toggle-row">
+                <button type="button" class="toggle-btn active" data-field="prevService" data-value="Bəli" onclick="selectToggle(this)">Bəli</button>
+                <button type="button" class="toggle-btn" data-field="prevService" data-value="Xeyir" onclick="selectToggle(this)">Xeyir</button>
+              </div>
+              <input type="hidden" name="prevService" value="Bəli" />
+            </div>
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i> Göndər
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- ÇATDIRILMA TAB -->
+      <div id="tab-catdirilma" class="tab-panel">
+        <h2 class="tab-title">Çatdırılma və quraşdırılma</h2>
+        <p class="tab-desc">Çatdırılma quraşdırılma xidməti və ehdiyat hissə ilə təmin olunması.</p>
+        <div class="media-grid media-grid-2 mt-20" id="catdirilmaGrid">
+          <div class="media-placeholder" onclick="triggerUpload('catdirilma', this)">
+            <i class="fas fa-plus"></i>
+            <span>Şəkil/Video əlavə et</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- BİZİMLƏ ƏLAQƏ TAB -->
+      <div id="tab-elaqe" class="tab-panel">
+        <h2 class="tab-title">Bizimlə Əlaqə</h2>
+        <div class="contact-cards-settings">
+          <div class="contact-card-s">
+            <div class="contact-card-s-label">TELEFON</div>
+            <a href="tel:+994102502015"><i class="fas fa-phone"></i> 010 250 20 15</a>
+            <a href="tel:+994703800678"><i class="fas fa-phone"></i> 070 380 06 78</a>
+          </div>
+          <div class="contact-card-s">
+            <div class="contact-card-s-label">WHATSAPP</div>
+            <a href="https://wa.me/994102502015" target="_blank"><i class="fab fa-whatsapp"></i> 010 250 20 15</a>
+            <a href="https://wa.me/994703800678" target="_blank"><i class="fab fa-whatsapp"></i> 070 380 06 78</a>
+          </div>
+          <div class="contact-card-s">
+            <div class="contact-card-s-label">ÜNVAN &amp; EMAİL</div>
+            <span><i class="fas fa-location-dot"></i> Bakı, Səməd Vurğun 230</span>
+            <a href="mailto:zaur.mikayilov@limondental.az"><i class="fas fa-envelope"></i> zaur.mikayilov@limondental.az</a>
+          </div>
+          <div class="contact-card-s">
+            <div class="contact-card-s-label">RƏSMİ SAYT</div>
+            <a href="https://limondental.az" target="_blank"><i class="fas fa-globe"></i> limondental.az</a>
+            <a href="https://www.instagram.com/limondentalservis.az" target="_blank"><i class="fab fa-instagram"></i> @limondentalservis.az</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- END SETTINGS PAGE -->
+
+<!-- ===== LIGHTBOX ===== -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()"><i class="fas fa-times"></i></button>
+  <button class="lightbox-prev" onclick="lightboxNav(-1, event)"><i class="fas fa-chevron-left"></i></button>
+  <button class="lightbox-next" onclick="lightboxNav(1, event)"><i class="fas fa-chevron-right"></i></button>
+  <div class="lightbox-content" onclick="event.stopPropagation()">
+    <img id="lightboxImg" src="" alt="" style="display:none" />
+    <video id="lightboxVideo" controls style="display:none"></video>
+  </div>
+</div>
+
+<!-- Hidden file input for uploads -->
+<input type="file" id="globalFileInput" accept="image/*,video/*" multiple style="display:none" onchange="handleGlobalUpload(this)" />
+
+<!-- Toast notification -->
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
